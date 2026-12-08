@@ -11,6 +11,9 @@ Static GitHub Pages site hosting Impressum (legal notice) and privacy policies f
   - `mine-sweeper-neon/index.html`
   - `mine-sweeper-neon/privacy.html`
   - `mine-sweeper-neon/impressum.html`
+  - `light-the-lane/index.html`
+  - `light-the-lane/privacy.html`
+  - `light-the-lane/impressum.html`
 
 ## GitHub Pages Setup
 
@@ -23,6 +26,8 @@ Static GitHub Pages site hosting Impressum (legal notice) and privacy policies f
 - Publisher root: `https://nawrasnasser.github.io/legal/`
 - Embercount: Minesweeper — Privacy Policy: `https://nawrasnasser.github.io/legal/mine-sweeper-neon/privacy.html`
 - Embercount: Minesweeper — Impressum: `https://nawrasnasser.github.io/legal/mine-sweeper-neon/impressum.html`
+- Light the Lane — Privacy Policy: `https://nawrasnasser.github.io/legal/light-the-lane/privacy.html`
+- Light the Lane — Impressum: `https://nawrasnasser.github.io/legal/light-the-lane/impressum.html`
 
 ## Embercount rebrand
 
