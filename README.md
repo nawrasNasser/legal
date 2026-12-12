@@ -32,3 +32,9 @@ Static GitHub Pages site hosting Impressum (legal notice) and privacy policies f
 ## Embercount rebrand
 
 The public game name is Embercount: Minesweeper (formerly Mine Sweeper Neon). Keep the `mine-sweeper-neon/` URL path and `com.nasser.minesweeper.neon` application ID stable so existing store and in-app references remain valid.
+
+## Voltflit
+
+- Overview: https://nawrasnasser.github.io/legal/voltflit/
+- Privacy: https://nawrasnasser.github.io/legal/voltflit/privacy.html
+- Impressum: https://nawrasnasser.github.io/legal/voltflit/impressum.html
